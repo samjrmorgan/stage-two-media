@@ -18,13 +18,13 @@ export const journalPosts: JournalPost[] = [
     excerpt:
       "Snow, Christmas markets and drone alerts: telling the stories of families affected by the war in Ukraine, on location in Moldova with Mission Without Borders.",
     body: [
-      "I went to Moldova with an organisation called Mission Without Borders to tell the stories of families affected by the war in Ukraine. A lot of families have had to flee Ukraine to survive.",
-      "The first thing I remember is the snow. It was cold, there wasn't much colour, and the country felt run down, without a lot of life in it. But it was Christmas market season, and they go the extra mile to try to bring that life back.",
-      "The Mission Without Borders team were fantastic. They have a mission and they know what needs to be done - I was merely there as one piece of their strategy to bring more awareness to the cause. It was their first proper content-gathering trip and it was hugely successful. We shot around ten different stories.",
+      "We went to Moldova with an organisation called Mission Without Borders to tell the stories of families affected by the war in Ukraine. A lot of families have had to flee Ukraine to survive.",
+      "The first thing we remember is the snow. It was cold, there wasn't much colour, and the country felt run down, without a lot of life in it. But it was Christmas market season, and they go the extra mile to try to bring that life back.",
+      "The Mission Without Borders team were fantastic. They have a mission and they know what needs to be done - we were merely there as one piece of their strategy to bring more awareness to the cause. It was their first proper content-gathering trip and it was hugely successful. We shot around ten different stories.",
       "One day we travelled to Palanca, on the border with Ukraine, about 50 kilometres from Odesa. On the way there were a lot of drone alerts for the city, and we could see plumes of smoke over it. It was fairly confronting.",
       "We talked to about 15 Ukrainian refugees, who told us some pretty unbelievable stories. We know a lot about the war, but not much about the people affected by it. Hearing first hand what they've had to go through was unfathomable.",
-      "The hardest part was the children. Every time they hear a drone, they run into their parents' bedroom, thinking they're going to be struck. I met some of the coolest kids over there, and they're living it tough.",
-      "I wasn't ready for it to be over. It felt like we were only just scratching the surface.",
+      "The hardest part was the children. Every time they hear a drone, they run into their parents' bedroom, thinking they're going to be struck. We met some of the coolest kids over there, and they're living it tough.",
+      "We weren't ready for it to be over. It felt like we were only just scratching the surface.",
     ],
     cover: {
       src: "/images/journal/fifty-kilometres-from-odesa.jpg",

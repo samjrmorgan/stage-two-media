@@ -329,23 +329,27 @@ export default function Home() {
             </p>
           </Reveal>
           <Reveal delay={80}>
-            <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-10">
+            <div className="flex flex-wrap justify-center gap-y-6 [--logo-scale:0.72] sm:[--logo-scale:0.85] xl:[--logo-scale:1]">
               {clientLogos.map((client) => (
                 <div
                   key={client.name}
-                  className="relative h-8 md:h-9 opacity-60 hover:opacity-100 transition-opacity"
-                  style={{
-                    width: `${(client.aspect * (client.height ?? 32)).toFixed(0)}px`,
-                    height: client.height,
-                  }}
+                  className="flex h-20 w-1/3 items-center justify-center px-2 sm:w-1/5 lg:w-1/7"
                 >
-                  <Image
-                    src={client.logo}
-                    alt={client.name}
-                    fill
-                    sizes="200px"
-                    className="object-contain"
-                  />
+                  <div
+                    className="relative max-w-full opacity-60 hover:opacity-100 transition-opacity"
+                    style={{
+                      width: `calc(${Math.round(client.aspect * client.height)}px * var(--logo-scale))`,
+                      height: `calc(${client.height}px * var(--logo-scale))`,
+                    }}
+                  >
+                    <Image
+                      src={client.logo}
+                      alt={client.name}
+                      fill
+                      sizes="200px"
+                      className="object-contain"
+                    />
+                  </div>
                 </div>
               ))}
             </div>
