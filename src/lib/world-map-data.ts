@@ -38,5 +38,7 @@ export const worldMapMarkers: WorldMapMarker[] = [
   { name: "Lauterbrunnen, Switzerland", tag: "Pro bono work", x: 509.16, y: 99.62, home: false },
   { name: "Dhaka, Bangladesh", tag: "World Vision", x: 728.72, y: 171.21, home: false },
   { name: "Vancouver, Canada", tag: "Pro bono work", x: 196.13, y: 91.38, home: false },
-  { name: "London, UK", tag: "Multiple projects", x: 489.7, y: 84.64, home: false }
+  { name: "London, UK", tag: "Multiple projects", x: 489.7, y: 84.64, home: false },
+  { name: "Chisinau, Moldova", tag: "Mission Without Borders", x: 559.78, y: 98.34, home: false },
+  { name: "Tokyo, Japan", tag: "", x: 845.66, y: 133.73, home: false }
 ];

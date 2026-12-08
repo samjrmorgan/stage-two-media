@@ -80,7 +80,7 @@ export function WorldMap() {
           >
             <div className="whitespace-nowrap rounded-md border border-white/15 bg-black px-3 py-2 text-xs shadow-lg">
               <p className="text-offwhite font-medium">{m.name}</p>
-              <p className="text-steel">{m.tag}</p>
+              {m.tag && <p className="text-steel">{m.tag}</p>}
             </div>
           </div>
         );
