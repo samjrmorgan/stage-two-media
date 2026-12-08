@@ -334,7 +334,10 @@ export default function Home() {
                 <div
                   key={client.name}
                   className="relative h-8 md:h-9 opacity-60 hover:opacity-100 transition-opacity"
-                  style={{ width: `${(client.aspect * 32).toFixed(0)}px` }}
+                  style={{
+                    width: `${(client.aspect * (client.height ?? 32)).toFixed(0)}px`,
+                    height: client.height,
+                  }}
                 >
                   <Image
                     src={client.logo}
