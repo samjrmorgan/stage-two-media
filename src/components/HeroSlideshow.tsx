@@ -65,6 +65,7 @@ export function HeroSlideshow() {
             priority={i === 0}
             sizes="100vw"
             className={fadeClass}
+            style={slide.focus ? { objectPosition: slide.focus } : undefined}
           />
         );
       })}

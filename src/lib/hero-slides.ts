@@ -5,6 +5,8 @@ export type HeroSlide = {
   alt: string;
   /** Alt text for `mobileSrc`, when it depicts different content than `src`. */
   mobileAlt?: string;
+  /** CSS object-position, to keep a subject clear of the headline. Defaults to centre. */
+  focus?: string;
   award?: {
     label: string;
     detail: string;
@@ -46,8 +48,9 @@ export const heroSlides: HeroSlide[] = [
     alt: "A rider leaning into a corner on a vintage number 20 racing motorcycle, from Stage Two's documentary Zero to 100",
   },
   {
-    src: "/images/work/documentary-ghana/documentary-ghana-03.jpg",
-    alt: "Silhouette of a woman in a doorway, Ghana",
+    src: "/images/hero/moldova-snow.jpg",
+    focus: "50% 75%",
+    alt: "A man in a navy winter jacket and black beanie carrying an axe over his shoulder as snow falls on a village path in Moldova",
   },
   {
     src: "/images/hero/ben-mirjam-upscaled.jpg",
